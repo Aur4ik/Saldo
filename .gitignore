@@ -1,0 +1,7 @@
+.venv/
+.deps/
+pgdata/
+.key
+*.log
+__pycache__/
+*.zip

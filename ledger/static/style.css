@@ -1,0 +1,37 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f3f5f9;color:#182444;font:16px/1.5 "Segoe UI",sans-serif}
+main,nav{width:min(1080px,92%);margin:auto}
+header,article,section,.box,.filters{background:white}
+nav,.line,.filters{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+nav{padding:18px 0}
+.brand{font-size:25px;letter-spacing:-1px;margin-right:auto;color:#142249}
+a,.plain{color:#4255ba;text-decoration:none;font-weight:600}
+a:hover,.plain:hover{text-decoration:underline}
+main{padding:42px 0}
+.line{justify-content:space-between;margin-bottom:20px}
+h1,h2{line-height:1.15;letter-spacing:-.04em;margin:16px 0}
+button,.btn{display:inline-block;border:0;border-radius:12px;background:#414fc1;color:white;padding:12px 18px;cursor:pointer;font:600 15px "Segoe UI",sans-serif}
+button:hover,.btn:hover{background:#293987;text-decoration:none}
+.plain,.plain:hover{padding:0;background:none}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:30px}
+article,section,.box,.filters{padding:26px;border-radius:22px;overflow-wrap:anywhere}
+article b{display:block;font-size:clamp(22px,2.6vw,34px);letter-spacing:-.04em;margin-top:14px}
+.hero{background:radial-gradient(circle at 100% 110%,#a3efe4 0 23%,transparent 23.2% 28%,#818dfe 28.2% 41%,transparent 41.2%),#253386;color:white}
+article.hero{background-size:140% 100%}
+section.hero{padding:7%}
+.hero h1{font-size:clamp(44px,7vw,86px)}
+.hero p{max-width:55%;font-size:19px;margin-bottom:32px}
+.hero a{color:white}
+.hero .btn{background:#acf4df;color:#13255d}
+.in{color:#00765b}.out,.errorlist{color:#bb3c43}
+.row{display:grid;grid-template-columns:2fr 1fr 1fr 1.3fr;gap:10px;padding:18px 0;color:inherit;border-bottom:1px solid #edf0f6}
+.row:last-child{border:none}.row:hover{background:#f7f9ff;text-decoration:none}
+.row strong:last-child{text-align:right}
+.row span,.helptext,.box li,label{color:#596783;font-size:14px;font-weight:400}
+.box{max-width:540px;margin:auto;padding:36px}
+input,select{width:100%;font:inherit;color:inherit;padding:10px;border:1px solid #ccd4e6;border-radius:10px;margin-top:5px;background:white}
+.filters{align-items:end;gap:14px;margin-bottom:22px}
+.filters div{flex:1 1 21%;min-width:155px}
+.filters a{padding:10px}
+.errorlist,.errorlist li{color:#ad273f}
+@media(max-width:760px){.cards{grid-template-columns:1fr}.row{grid-template-columns:1fr 1fr}.row span:nth-child(2){text-align:right}nav{gap:12px}.brand{width:100%}.hero p{max-width:100%}section.hero{background:#253386}main{padding:20px 0}.box,section{padding:18px}}
